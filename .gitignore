@@ -1,0 +1,33 @@
+# ============================================
+# Vine:too
+# Root Git Ignore
+# ============================================
+
+# Environment / secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# PHP / Composer
+/backend/vendor/
+/backend/.env
+/backend/.env.*
+
+# Runtime / storage
+/backend/storage/logs/*
+/backend/storage/cache/*
+
+# Temporary files
+*.tmp
+*.temp
